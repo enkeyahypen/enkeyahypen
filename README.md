@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=KEYA&fontSize=65&color=0:0B0D17,50:312E81,100:BC13FE&stroke=00F5FF&fontColor=FFFFFF&animation=fadeIn&desc=BUILDING%20BEYOND%20BOUNDARIES&descAlignY=75&descSize=15" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=KEYA&fontSize=65&color=0:0B0D17,50:312E81,100:ED732D&stroke=00F5FF&fontColor=FFFFFF&animation=fadeIn&desc=BUILDING%20BEYOND%20BOUNDARIES&descAlignY=75&descSize=15" width="100%"/>
 
 ### `ROBOTICS AND EMBEDDED SYSTEMS × AI AND SWE × XR SYSTEMS`
 
@@ -7,7 +7,7 @@
 <img src="https://img.shields.io/badge/LINKEDIN-0B0D17?style=for-the-badge&logo=linkedin&logoColor=00F5FF"/>
 </a>
 <a href="YOUR_PORTFOLIO_URL">
-<img src="https://img.shields.io/badge/PORTFOLIO-0B0D17?style=for-the-badge&logo=firefox&logoColor=BC13FE"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-0B0D17?style=for-the-badge&logo=firefox&logoColor=ED732D"/>
 </a>
 <a href="mailto:keya.rachh24@gmail.com">
 <img src="https://img.shields.io/badge/CONTACT-0B0D17?style=for-the-badge&logo=gmail&logoColor=FF2E63"/>
@@ -17,10 +17,7 @@
 
 </div>
 
-
 <div align="center">
-
-<img src="https://img.shields.io/badge/CONTRIBUTION%20GAME-00F5FF?style=for-the-badge"/>
 
 ### `THE CONTRIBUTION ARCADE`
 
@@ -39,15 +36,12 @@
     width="100%"
   />
 </picture>
-
-`GAME STATUS: INFINITE MODE`
-
 </div>
 
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/01-IDENTITY%20MATRIX-BC13FE?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/01-IDENTITY%20MATRIX-ED732D?style=for-the-badge"/>
 
 ### `> INITIALIZING USER PROFILE...`
 
@@ -118,7 +112,7 @@ I'm particularly interested in bringing together **AI, robotics, automation and 
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/03-TECHNICAL%20ARSENAL-BC13FE?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/03-TECHNICAL%20ARSENAL-ED732D?style=for-the-badge"/>
 
 ### `TOOLS OF THE TRADE`
 
@@ -303,7 +297,7 @@ Currently developing the software and AI components, with embedded implementatio
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E63,50:BC13FE,100:00F5FF&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E63,50:ED732D,100:00F5FF&height=120&section=footer" width="100%"/>
 
 ### `THINK. BUILD. EXPERIMENT. REPEAT.`
 

@@ -24,7 +24,7 @@ jobs:
           github_user_name: enkeyahypen
           outputs: |
             dist/github-snake.svg?color_snake=%2300F5FF&palette=github-dark
-            dist/github-snake-dark.svg?color_snake=%23BC13FE&palette=github-dark
+            dist/github-snake-dark.svg?color_snake=%23ED732D&palette=github-dark
 
       - name: Push Snake Animation to Output Branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
