@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title description">
+  <title id="title">Moonlit night-garden footer</title>
+  <desc id="description">A quiet night skyline with cherry blossoms and a pale moon, matching the README banner.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#100d16"/>
+      <stop offset="1" stop-color="#261522"/>
+    </linearGradient>
+    <linearGradient id="moon" x2="0.8" y2="1">
+      <stop stop-color="#f8d5df"/>
+      <stop offset="1" stop-color="#bd829f"/>
+    </linearGradient>
+    <pattern id="windows" width="16" height="18" patternUnits="userSpaceOnUse">
+      <rect x="4" y="5" width="3" height="6" fill="#efb9ce" opacity=".7"/>
+      <rect x="10" y="5" width="2" height="6" fill="#8a667f" opacity=".65"/>
+    </pattern>
+    <pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".55" fill="#fff" opacity=".18"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="150" fill="url(#sky)"/>
+
+  <g fill="#f1dce5">
+    <circle cx="322" cy="36" r="1.2"/><circle cx="410" cy="76" r="1"/>
+    <circle cx="570" cy="27" r="1.3"/><circle cx="690" cy="62" r="1"/>
+    <circle cx="766" cy="31" r="1.2"/><circle cx="889" cy="69" r="1"/>
+    <circle cx="1095" cy="28" r="1.2"/><circle cx="1150" cy="88" r="1"/>
+  </g>
+  <circle cx="1018" cy="55" r="35" fill="#deabc1" opacity=".12"/>
+  <circle cx="1018" cy="55" r="27" fill="url(#moon)"/>
+
+  <g fill="#3a2738">
+    <path d="M288 77h46v73h-46zM344 98h53v52h-53zM407 67h49v83h-49z"/>
+    <path d="M467 105h42v45h-42zM520 82h58v68h-58zM590 98h43v52h-43z"/>
+    <path d="M646 73h51v77h-51zM707 103h57v47h-57zM773 82h44v68h-44z"/>
+    <path d="M828 101h54v49h-54zM894 73h47v77h-47zM952 99h48v51h-48z"/>
+    <path d="M1040 82h48v68h-48zM1098 105h56v45h-56zM1164 76h36v74h-36z"/>
+  </g>
+  <g fill="url(#windows)" opacity=".8">
+    <path d="M288 77h46v73h-46zM344 98h53v52h-53zM407 67h49v83h-49z"/>
+    <path d="M467 105h42v45h-42zM520 82h58v68h-58zM590 98h43v52h-43z"/>
+    <path d="M646 73h51v77h-51zM707 103h57v47h-57zM773 82h44v68h-44z"/>
+    <path d="M828 101h54v49h-54zM894 73h47v77h-47zM952 99h48v51h-48z"/>
+    <path d="M1040 82h48v68h-48zM1098 105h56v45h-56zM1164 76h36v74h-36z"/>
+  </g>
+  <path d="M0 126c137-15 248 5 369-1 135-7 244-1 367 0 163 2 296-13 464 0v25H0Z" fill="#21131f"/>
+
+  <g fill="none" stroke="#513348" stroke-width="7" stroke-linecap="round">
+    <path d="M-23 160C37 119 54 74 105 27c16-15 32-22 52-28"/>
+    <path d="M24 128c38-9 68-4 101 7M65 90c-3-18 0-33 8-47M111 45c1-15 8-25 19-33"/>
+  </g>
+  <g fill="#bd789b">
+    <circle cx="92" cy="38" r="17"/><circle cx="121" cy="25" r="16"/><circle cx="150" cy="37" r="19"/>
+    <circle cx="66" cy="67" r="18"/><circle cx="101" cy="68" r="20"/><circle cx="137" cy="66" r="18"/>
+    <circle cx="43" cy="100" r="17"/><circle cx="76" cy="103" r="19"/><circle cx="113" cy="99" r="20"/>
+    <circle cx="150" cy="95" r="17"/><circle cx="177" cy="78" r="15"/>
+  </g>
+  <g fill="#e1a8bd" opacity=".9">
+    <circle cx="87" cy="32" r="7"/><circle cx="128" cy="18" r="6"/><circle cx="156" cy="43" r="7"/>
+    <circle cx="60" cy="62" r="7"/><circle cx="109" cy="61" r="8"/><circle cx="144" cy="89" r="7"/>
+    <circle cx="39" cy="94" r="7"/><circle cx="82" cy="111" r="7"/><circle cx="119" cy="91" r="7"/>
+  </g>
+
+  <rect width="1200" height="150" fill="url(#grain)" opacity=".34"/>
+</svg>

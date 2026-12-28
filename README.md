@@ -289,7 +289,7 @@ Currently developing the software and AI components, with embedded implementatio
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E63,50:ED732D,100:00F5FF&height=120&section=footer" width="100%"/>
+<img src="./footer-night-garden.svg" width="100%" alt="Moonlit skyline and cherry blossoms matching the banner"/>
 
 ### `THINK. BUILD. EXPERIMENT. REPEAT.`
 
