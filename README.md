@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=ENKEYA&fontSize=65&color=0:0B0D17,50:312E81,100:BC13FE&stroke=00F5FF&fontColor=FFFFFF&animation=fadeIn&desc=BUILDING%20BEYOND%20BOUNDARIES&descAlignY=75&descSize=15" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=KEYA&fontSize=65&color=0:0B0D17,50:312E81,100:BC13FE&stroke=00F5FF&fontColor=FFFFFF&animation=fadeIn&desc=BUILDING%20BEYOND%20BOUNDARIES&descAlignY=75&descSize=15" width="100%"/>
 
 <br/>
 
