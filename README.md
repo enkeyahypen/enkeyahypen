@@ -88,7 +88,7 @@ I'm particularly interested in bringing together **AI, robotics, automation and 
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/02-ENGINEERING%20MODULES-00F5FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/02-ENGINEERING%20MODULES-FF2E63?style=for-the-badge"/>
 
 ### `SELECT YOUR DOMAIN`
 
