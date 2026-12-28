@@ -10,7 +10,7 @@
 
 <br/><br/>
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/keya-rachh-4b1786382/">
 <img src="https://img.shields.io/badge/LINKEDIN-0B0D17?style=for-the-badge&logo=linkedin&logoColor=00F5FF"/>
 </a>
 <a href="YOUR_PORTFOLIO_URL">
