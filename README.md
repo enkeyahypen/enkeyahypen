@@ -1,28 +1,42 @@
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&height=220&text=ENKEYA&fontSize=65&color=0:0F172A,50:312E81,100:0891B2&stroke=38BDF8&fontColor=FFFFFF&animation=fadeIn&desc=BUILDING%20BEYOND%20BOUNDARIES&descAlignY=75&descSize=15](https://capsule-render.vercel.app/api?type=venom\&height=220\&text=ENKEYA\&fontSize=65\&color=0:0F172A,50:312E81,100:0891B2\&stroke=38BDF8\&fontColor=FFFFFF\&animation=fadeIn\&desc=BUILDING%20BEYOND%20BOUNDARIES\&descAlignY=75\&descSize=15)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=ENKEYA&fontSize=65&color=0:0B0D17,50:312E81,100:BC13FE&stroke=00F5FF&fontColor=FFFFFF&animation=fadeIn&desc=BUILDING%20BEYOND%20BOUNDARIES&descAlignY=75&descSize=15" width="100%"/>
 
-\<br/>
+<br/>
 
-### `Computer Engineering × Software × Intelligent Systems`
+### `COMPUTER ENGINEERING × SOFTWARE × INTELLIGENT SYSTEMS`
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Engineering+the+digital+world.;Building+intelligent+systems.;Exploring+robotics+%26+embedded+technology.;Experimenting+with+immersive+experiences.;Turning+ideas+into+working+systems](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=18\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Engineering+the+digital+world.;Building+intelligent+systems.;Exploring+robotics+%26+embedded+technology.;Experimenting+with+immersive+experiences.;Turning+ideas+into+working+systems)." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=00F5FF&center=true&vCenter=true&width=650&lines=Engineering+the+digital+world.;Building+intelligent+systems.;Exploring+robotics+%26+embedded+technology.;Experimenting+with+immersive+experiences.;Turning+ideas+into+working+systems." />
 
-\<br/>
+<br/><br/>
 
-\<a href="YOUR_LINKEDIN_URL"> \<img src="[https://img.shields.io/badge/LINKEDIN-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8](https://img.shields.io/badge/LINKEDIN-0F172A?style=for-the-badge\&logo=linkedin\&logoColor=38BDF8)"/> \</a> \<a href="YOUR_PORTFOLIO_URL"> \<img src="[https://img.shields.io/badge/PORTFOLIO-0F172A?style=for-the-badge&logo=firefox&logoColor=38BDF8](https://img.shields.io/badge/PORTFOLIO-0F172A?style=for-the-badge\&logo=firefox\&logoColor=38BDF8)"/> \</a> \<a href="mailto\:YOUR_EMAIL"> \<img src="[https://img.shields.io/badge/CONTACT-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8](https://img.shields.io/badge/CONTACT-0F172A?style=for-the-badge\&logo=gmail\&logoColor=38BDF8)"/> \</a>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LINKEDIN-0B0D17?style=for-the-badge&logo=linkedin&logoColor=00F5FF"/>
+</a>
+<a href="YOUR_PORTFOLIO_URL">
+<img src="https://img.shields.io/badge/PORTFOLIO-0B0D17?style=for-the-badge&logo=firefox&logoColor=BC13FE"/>
+</a>
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/CONTACT-0B0D17?style=for-the-badge&logo=gmail&logoColor=FF2E63"/>
+</a>
 
-\</div>
+<br/><br/>
+
+`[ SYSTEM INITIALIZED ]` &nbsp; ` [ ACCESS GRANTED ]` &nbsp; `[ USER ACTIVE ]`
+
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-`[ SYSTEM INITIALIZED ]`   ` [ EXPLORING NEW POSSIBILITIES ]`
+<img src="https://img.shields.io/badge/01-IDENTITY%20MATRIX-BC13FE?style=for-the-badge"/>
 
-\</div>
+### `> INITIALIZING USER PROFILE...`
 
-## 01 / THE ENGINEER BEHIND THE CODE
+`USER: ENKEYA` &nbsp; `ACCESS: ENGINEERING` &nbsp; `STATUS: ACTIVE`
+
+</div>
 
 ```python
 class Engineer:
@@ -30,9 +44,10 @@ class Engineer:
     def __init__(self):
         self.name = "Enkeya"
         self.education = "Computer Engineering @ UT Dallas"
-        self.focus = [
-            "Software Development",
+
+        self.interests = [
             "Artificial Intelligence",
+            "Software Engineering",
             "Robotics & Automation",
             "Embedded Systems",
             "Immersive Technology"
@@ -47,245 +62,243 @@ class Engineer:
 
         self.philosophy = "Build. Break. Understand. Improve."
 
-    def introduce(self):
-        return "Curious mind. Engineering mindset. Endless iterations."
+    def mission(self):
+        return "Engineering beyond conventional boundaries."
 
 
 me = Engineer()
-print(me.introduce())
+print(me.mission())
 ```
 
-I'm a Computer Engineering student at **The University of Texas at Dallas**, interested in building technology that connects the digital and physical worlds.
+I'm a Computer Engineering student at **The University of Texas at Dallas**, fascinated by the intersection of software, hardware and intelligent systems.
 
-I enjoy working across disciplines, whether that's developing intelligent software, experimenting with machine learning, designing applications, or exploring how embedded hardware can interact with virtual environments.
+I enjoy exploring different areas of technology, from developing intelligent applications and experimenting with machine learning to working with embedded hardware and robotics.
 
-I'm particularly fascinated by the intersection of **robotics, automation, AI and immersive technology**.
+I'm particularly interested in bringing together **AI, robotics, automation and immersive technology** to create meaningful real-world experiences.
 
-I don't want to limit myself to one domain. I want to understand how different technologies come together to create something meaningful.
+<div align="center">
 
----
+`[ CURIOUS BY DESIGN ]` &nbsp; `[ BUILT TO EXPERIMENT ]`
 
-## 02 / MY ENGINEERING PLAYGROUND
-
-\<div align="center">
-
-| DOMAIN              | WHAT INTERESTS ME                           |
-| :------------------ | :------------------------------------------ |
-| `01` AI & ML        | Intelligent systems, computer vision, NLP   |
-| `02` Software       | Full-stack development, APIs, system design |
-| `03` Embedded       | Microcontrollers, hardware integration      |
-| `04` Robotics       | Automation, ROS 2, physical computing       |
-| `05` Immersive Tech | Game development, VR/AR, haptics            |
-
-\</div>
+</div>
 
 ---
 
-## 03 / TECHNICAL ARSENAL
+<div align="center">
 
-**Languages**
+<img src="https://img.shields.io/badge/02-ENGINEERING%20MODULES-00F5FF?style=for-the-badge"/>
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,js,php](https://skillicons.dev/icons?i=c,cpp,java,python,js,php)"/>
-\</p>
+### `SELECT YOUR DOMAIN`
 
-**Development & Frameworks**
+</div>
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,fastapi](https://skillicons.dev/icons?i=html,css,react,nodejs,fastapi)"/>
-\</p>
+| MODULE | DOMAIN | SPECIALIZATION |
+|:---:|---|---|
+| `01` | AI / ML | NLP, Computer Vision, Intelligent Systems |
+| `02` | SOFTWARE | Full-Stack Development, APIs, System Design |
+| `03` | EMBEDDED | Microcontrollers, Hardware Integration |
+| `04` | ROBOTICS | ROS 2, Automation, Physical Computing |
+| `05` | IMMERSIVE | Game Development, VR/AR, Haptics |
 
-**AI / Machine Learning**
+<div align="center">
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn)"/>
-\</p>
+`5 MODULES DETECTED` &nbsp; `SYSTEM EXPANDING...`
 
-**Hardware & Engineering**
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=arduino,raspberrypi,linux](https://skillicons.dev/icons?i=arduino,raspberrypi,linux)"/>
-\</p>
-
-**Tools & Creative Development**
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,docker,vscode,unity,blender](https://skillicons.dev/icons?i=git,github,docker,vscode,unity,blender)"/>
-\</p>
-
-**Currently expanding:** ESP32 · ROS 2 · Gazebo · Godot · Computer Vision
+</div>
 
 ---
 
-## 04 / SELECTED EXPERIMENTS
+<div align="center">
 
-*Ideas become interesting when you start building them.*
+<img src="https://img.shields.io/badge/03-TECHNICAL%20ARSENAL-BC13FE?style=for-the-badge"/>
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+### `TOOLS OF THE TRADE`
 
-### ◈ EduLLM
+</div>
 
-**Educational AI | NLP**
+**[ 01 ] PROGRAMMING LANGUAGES**
 
-An educational question-answering system built around NCERT textbooks, previous-year questions and semantic retrieval.
+<p>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php&theme=dark"/>
+</p>
 
-- Document processing
-- Transformer-based NLP
+**[ 02 ] DEVELOPMENT**
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,fastapi,mysql&theme=dark"/>
+</p>
+
+**[ 03 ] ARTIFICIAL INTELLIGENCE**
+
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark"/>
+</p>
+
+**[ 04 ] HARDWARE & ROBOTICS**
+
+<p>
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux&theme=dark"/>
+</p>
+
+**[ 05 ] DEVELOPMENT ENVIRONMENT**
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,unity,blender&theme=dark"/>
+</p>
+
+<div align="center">
+
+`TECH STACK: CONTINUOUSLY EXPANDING`
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/04-CLASSIFIED%20PROJECT%20ARCHIVE-FF2E63?style=for-the-badge"/>
+
+### `ACCESSING ENGINEERING DATABASE...`
+
+*Selected experiments, systems and builds.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**PROJECT_001 // EDULLM**
+
+### EduLLM
+
+`ARTIFICIAL INTELLIGENCE`
+
+An educational question-answering system built around academic resources, semantic retrieval and transformer-based NLP.
+
+- NCERT textbooks and previous-year questions
 - Semantic search
 - Explainable AI
+- Question-answering system
 
-`Python` `DistilBERT` `FAISS` `SHAP`
+`PYTHON` `DISTILBERT` `FAISS` `SHAP`
 
-[EXPLORE REPOSITORY →](YOUR_EDULLM_REPO)
+[↗ ACCESS REPOSITORY](YOUR_EDULLM_REPO)
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### ◈ HeartGuard AI
+**PROJECT_002 // HEARTGUARD**
 
-**Machine Learning | Healthcare**
+### HeartGuard AI
+
+`MACHINE LEARNING`
 
 A predictive system exploring heart-risk assessment in radiotherapy patients.
 
-- Machine learning models
 - Risk prediction
+- Machine learning models
 - Model explainability
 - API and dashboard
 
-`Python` `XGBoost` `Random Forest` `SHAP`
+`PYTHON` `XGBOOST` `SHAP`
 
-[EXPLORE REPOSITORY →](YOUR_HEARTGUARD_REPO)
+[↗ ACCESS REPOSITORY](YOUR_HEARTGUARD_REPO)
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
-### ◈ MedConnect
+**PROJECT_003 // MEDCONNECT**
 
-**Full-Stack Development | Healthcare**
+### MedConnect
 
-An online consultation platform designed to connect patients with medical professionals.
+`FULL-STACK DEVELOPMENT`
+
+An online healthcare consultation platform connecting patients with medical professionals.
 
 - Patient and doctor workflows
 - Online consultations
-- Database-driven application
+- Database-driven architecture
 
-`PHP` `MySQL` `HTML` `CSS`
+`PHP` `MYSQL` `HTML` `CSS`
 
-[EXPLORE REPOSITORY →](YOUR_MEDCONNECT_REPO)
+[↗ ACCESS REPOSITORY](YOUR_MEDCONNECT_REPO)
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### ◈ CodeBridge
+**PROJECT_004 // CODEBRIDGE**
 
-**Developer Tools | Programming Languages**
+### CodeBridge
 
-Exploring how programming languages can be translated and explained through structured code analysis.
+`DEVELOPER TOOLS`
 
-- Source code analysis
+A programming tool exploring code analysis, language differences and structured explanations.
+
 - Abstract syntax trees
+- Code analysis
 - Language comparisons
 - Interactive learning
 
-`JavaScript` `Python` `AST` `Monaco`
+`JAVASCRIPT` `PYTHON` `AST`
 
-[EXPLORE REPOSITORY →](YOUR_CODEBRIDGE_REPO)
+[↗ ACCESS REPOSITORY](YOUR_CODEBRIDGE_REPO)
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
-### ◈ Traffic Simulator
+**PROJECT_005 // TRAFFIC_SIM**
 
-**Computer Vision | Simulation**
+### Traffic Simulator
+
+`COMPUTER VISION`
 
 A traffic simulation project integrating object detection with a simulated environment.
 
-`Python` `YOLO` `Pygame`
+`PYTHON` `YOLO` `PYGAME`
 
-[EXPLORE REPOSITORY →](YOUR_TRAFFIC_REPO)
+[↗ ACCESS REPOSITORY](YOUR_TRAFFIC_REPO)
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### ◈ Industrial Automation Lab
+**PROJECT_006 // AUTO_LAB**
 
-**Computer Vision | Embedded Systems**
+### Industrial Automation Lab
 
-Exploring automated defect detection and hardware-software integration.
+`COMPUTER VISION × EMBEDDED`
 
-Currently developing the software and AI components, with embedded hardware implementation planned.
+An industrial defect detection project exploring computer vision and hardware integration.
 
-`Python` `YOLO` `ESP32`
+Currently developing the software and AI components, with embedded implementation planned.
 
-[EXPLORE REPOSITORY →](YOUR_AUTOMATION_REPO)
+`PYTHON` `YOLO` `ESP32`
 
-\</td>
-\</tr>
-\</table>
+[↗ ACCESS REPOSITORY](YOUR_AUTOMATION_REPO)
 
----
+</td>
+</tr>
+</table>
 
-## 05 / BEYOND THE TERMINAL
+<div align="center">
 
-Technology is only one part of what I do.
+`END OF ARCHIVE` &nbsp; `MORE EXPERIMENTS IN PROGRESS`
 
-I'm also interested in creative expression, collaboration and community building.
 
-- **Robotics & Engineering:** Involved with the Solis Rover project and WMWE at UT Dallas.
-- **Community:** Interested in collaborative engineering projects and student-led technical initiatives.
-- **Creative Arts:** Certified Kathak dancer with interests in Bollywood, contemporary and K-pop dance.
-- **Creative Technology:** Fascinated by the intersection of game development, immersive experiences, design and technology.
 
-I enjoy exploring both the analytical and creative sides of problem-solving.
 
----
+<div align="center">
 
-## 06 / CURRENTLY IN THE LAB
-
-```bash
-$ cat current_focus.txt
-
-> Exploring ROS 2 and robotic systems
-> Experimenting with ESP32 and embedded hardware
-> Developing computer vision applications
-> Building software engineering projects
-> Exploring VR/AR and haptic technology
-
-STATUS: ALWAYS LEARNING
-```
-
----
-
-## 07 / GITHUB TELEMETRY
-
-\<div align="center">
-
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=enkeyahypen&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=A78BFA](https://github-readme-stats.vercel.app/api?username=enkeyahypen\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&icon_color=A78BFA)"/>
-
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=enkeyahypen&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8](https://github-readme-stats.vercel.app/api/top-langs/?username=enkeyahypen\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8)"/>
-
-\<br/>\<br/>
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=enkeyahypen&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=A78BFA&point=FFFFFF](https://github-readme-activity-graph.vercel.app/graph?username=enkeyahypen\&theme=tokyo-night\&hide_border=true\&bg_color=0D1117\&color=38BDF8\&line=A78BFA\&point=FFFFFF)" width="100%"/>
-
-\</div>
-
----
-
-\<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E63,50:BC13FE,100:00F5FF&height=120&section=footer" width="100%"/>
 
 ### `THINK. BUILD. EXPERIMENT. REPEAT.`
 
-*The best ideas live at the intersection of disciplines.*
+<code>END OF TRANSMISSION // SEE YOU IN THE NEXT BUILD</code>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:312E81,100:0F172A&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0891B2,50:312E81,100:0F172A\&height=120\&section=footer)"/>
-
-\</div>
+</div>
