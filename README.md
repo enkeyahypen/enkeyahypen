@@ -75,11 +75,8 @@ me = Engineer()
 print(me.mission())
 ```
 
-I'm a Computer Engineering student at **The University of Texas at Dallas**, fascinated by the intersection of software, hardware and intelligent systems.
-
-I enjoy exploring different areas of technology, from developing intelligent applications and experimenting with machine learning to working with embedded hardware and robotics.
-
-I'm particularly interested in bringing together **AI, robotics, automation and immersive technology** to create meaningful real-world experiences.
+I'm a Computer Engineering student at **The University of Texas at Dallas**, fascinated by the intersection of software and hardware.
+I’m drawn to the horizons where creativity like the sky meets curiosity like the earth the spills over and new possibilities begin.My journey reflects this. I'm interested in bringing together **AI, robotics and immersive technology** to redraw the current lines in technology.
 
 <div align="center">
 
@@ -93,7 +90,7 @@ I'm particularly interested in bringing together **AI, robotics, automation and 
 
 <img src="https://img.shields.io/badge/02-ENGINEERING%20MODULES-FF2E63?style=for-the-badge"/>
 
-### `SELECT YOUR DOMAIN`
+### `CHOOSE A DOMAIN`
 
 </div>
 
@@ -193,20 +190,12 @@ An educational question-answering system built around academic resources, semant
 </td>
 <td width="50%" valign="top">
 
-**PROJECT_002 // HEARTGUARD**
+**PROJECT_002 //Gamified Education Platform**
 
-### HeartGuard AI
+### Noesis Academy
 
-`MACHINE LEARNING`
+`Gamified DEVELOPMENT`
 
-A predictive system exploring heart-risk assessment in radiotherapy patients.
-
-- Risk prediction
-- Machine learning models
-- Model explainability
-- API and dashboard
-
-`PYTHON` `XGBOOST` `SHAP`
 
 [↗ ACCESS REPOSITORY](YOUR_HEARTGUARD_REPO)
 
@@ -273,9 +262,9 @@ A traffic simulation project integrating object detection with a simulated envir
 </td>
 <td width="50%" valign="top">
 
-**PROJECT_006 // AUTO_LAB**
+**PROJECT_006 //INSPECTRA **
 
-### Industrial Automation Lab
+### Computer Vision Inspection for Industrial Automation 
 
 `COMPUTER VISION × EMBEDDED`
 
@@ -285,7 +274,7 @@ Currently developing the software and AI components, with embedded implementatio
 
 `PYTHON` `YOLO` `ESP32`
 
-[↗ ACCESS REPOSITORY](YOUR_AUTOMATION_REPO)
+[↗ ACCESS REPOSITORY](https://github.com/enkeyahypen/INSPECTRA.git)
 
 </td>
 </tr>
