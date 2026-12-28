@@ -1,12 +1,7 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=KEYA&fontSize=65&color=0:0B0D17,50:312E81,100:BC13FE&stroke=00F5FF&fontColor=FFFFFF&animation=fadeIn&desc=BUILDING%20BEYOND%20BOUNDARIES&descAlignY=75&descSize=15" width="100%"/>
 
-
-### `COMPUTER ENGINEERING × SOFTWARE × INTELLIGENT SYSTEMS`
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=00F5FF&center=true&vCenter=true&width=650&lines=Engineering+the+digital+world.;Building+intelligent+systems.;Exploring+robotics+%26+embedded+technology.;Experimenting+with+immersive+experiences.;Turning+ideas+into+working+systems." />
-
-<br/><br/>
+### `ROBOTICS AND EMBEDDED SYSTEMS × AI AND SWE × XR SYSTEMS`
 
 <a href="https://www.linkedin.com/in/keya-rachh-4b1786382/">
 <img src="https://img.shields.io/badge/LINKEDIN-0B0D17?style=for-the-badge&logo=linkedin&logoColor=00F5FF"/>
@@ -14,16 +9,51 @@
 <a href="YOUR_PORTFOLIO_URL">
 <img src="https://img.shields.io/badge/PORTFOLIO-0B0D17?style=for-the-badge&logo=firefox&logoColor=BC13FE"/>
 </a>
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:keya.rachh24@gmail.com">
 <img src="https://img.shields.io/badge/CONTACT-0B0D17?style=for-the-badge&logo=gmail&logoColor=FF2E63"/>
 </a>
-
-<br/><br/>
 
 `[ SYSTEM INITIALIZED ]` &nbsp; ` [ ACCESS GRANTED ]` &nbsp; `[ USER ACTIVE ]`
 
 </div>
 
+--
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/07-CONTRIBUTION%20GAME-00F5FF?style=for-the-badge"/>
+
+### `THE CONTRIBUTION ARCADE`
+
+<p>
+  <i>Every contribution counts. Every commit moves the snake.</i>
+</p>
+
+<br/>
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/enkeyahypen/enkeyahypen/output/github-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/enkeyahypen/enkeyahypen/output/github-snake.svg"
+  />
+  <img
+    alt="GitHub Contribution Snake Animation"
+    src="https://raw.githubusercontent.com/enkeyahypen/enkeyahypen/output/github-snake.svg"
+    width="100%"
+  />
+</picture>
+
+<br/>
+
+`GAME STATUS: INFINITE MODE`
+
+</div>
+
+---
 ---
 
 <div align="center">
