@@ -17,19 +17,12 @@
 
 </div>
 
---
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/07-CONTRIBUTION%20GAME-00F5FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CONTRIBUTION%20GAME-00F5FF?style=for-the-badge"/>
 
 ### `THE CONTRIBUTION ARCADE`
-
-<p>
-  <i>Every contribution counts. Every commit moves the snake.</i>
-</p>
-
-<br/>
 
 <picture>
   <source
@@ -47,14 +40,10 @@
   />
 </picture>
 
-<br/>
-
 `GAME STATUS: INFINITE MODE`
 
 </div>
 
----
----
 
 <div align="center">
 
@@ -62,7 +51,7 @@
 
 ### `> INITIALIZING USER PROFILE...`
 
-`USER: ENKEYA` &nbsp; `ACCESS: ENGINEERING` &nbsp; `STATUS: ACTIVE`
+`USER: KEYA` &nbsp; `ACCESS: ENGINEERING` &nbsp; `STATUS: ACTIVE`
 
 </div>
 
@@ -70,10 +59,10 @@
 class Engineer:
 
     def __init__(self):
-        self.name = "Enkeya"
+        self.name = "Keya"
         self.education = "Computer Engineering @ UT Dallas"
 
-        self.interests = [
+        self.domains = [
             "Artificial Intelligence",
             "Software Engineering",
             "Robotics & Automation",
@@ -81,17 +70,8 @@ class Engineer:
             "Immersive Technology"
         ]
 
-        self.currently_exploring = [
-            "Computer Vision",
-            "ROS 2 & Robotics",
-            "Hardware-Software Integration",
-            "Game Development"
-        ]
-
-        self.philosophy = "Build. Break. Understand. Improve."
-
     def mission(self):
-        return "Engineering beyond conventional boundaries."
+        return "."
 
 
 me = Engineer()
@@ -211,7 +191,7 @@ An educational question-answering system built around academic resources, semant
 
 `PYTHON` `DISTILBERT` `FAISS` `SHAP`
 
-[↗ ACCESS REPOSITORY](YOUR_EDULLM_REPO)
+[↗ ACCESS REPOSITORY](https://github.com/enkeyahypen/EDU_LLM.git)
 
 </td>
 <td width="50%" valign="top">
@@ -253,7 +233,7 @@ An online healthcare consultation platform connecting patients with medical prof
 
 `PHP` `MYSQL` `HTML` `CSS`
 
-[↗ ACCESS REPOSITORY](YOUR_MEDCONNECT_REPO)
+[↗ ACCESS REPOSITORY](https://github.com/enkeyahypen/Med_Connect)
 
 </td>
 <td width="50%" valign="top">
@@ -273,7 +253,7 @@ A programming tool exploring code analysis, language differences and structured 
 
 `JAVASCRIPT` `PYTHON` `AST`
 
-[↗ ACCESS REPOSITORY](YOUR_CODEBRIDGE_REPO)
+[↗ ACCESS REPOSITORY](https://github.com/enkeyahypen/CODE_Bridge.git)
 
 </td>
 </tr>
