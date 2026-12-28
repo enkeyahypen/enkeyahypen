@@ -1,5 +1,8 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=KEYA&fontSize=65&color=0:0B0D17,50:312E81,100:ED732D&stroke=00F5FF&fontColor=FFFFFF&animation=fadeIn&desc=BUILDING%20BEYOND%20BOUNDARIES&descAlignY=75&descSize=15" width="100%"/>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./banner-preview.svg"/>
+  <img src="./night-garden-banner.gif" width="100%" alt="Moonlit city banner with falling cherry-blossom petals and a black panther"/>
+</picture>
 
 ### `ROBOTICS AND EMBEDDED SYSTEMS × AI AND SWE × XR SYSTEMS`
 

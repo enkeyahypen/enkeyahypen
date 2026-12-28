@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">Keya - night garden banner concept</title>
+  <desc id="description">A moonlit city in muted cherry-blossom pink, with a silhouetted black panther and the title Keya.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#100d16"/>
+      <stop offset="1" stop-color="#261522"/>
+    </linearGradient>
+    <linearGradient id="moon" x2="0.8" y2="1">
+      <stop stop-color="#f8d5df"/>
+      <stop offset="1" stop-color="#bd829f"/>
+    </linearGradient>
+    <linearGradient id="tower" x2="0" y2="1">
+      <stop stop-color="#c994b0"/>
+      <stop offset="1" stop-color="#654159"/>
+    </linearGradient>
+    <pattern id="windows" width="12" height="16" patternUnits="userSpaceOnUse">
+      <rect x="3" y="4" width="3" height="6" fill="#efb9ce" opacity=".8"/>
+      <rect x="8" y="4" width="2" height="6" fill="#8a667f" opacity=".8"/>
+    </pattern>
+    <pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".55" fill="#fff" opacity=".18"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#sky)"/>
+  <circle cx="1002" cy="76" r="44" fill="#deabc1" opacity=".12"/>
+  <circle cx="1002" cy="76" r="33" fill="url(#moon)"/>
+  <path d="M985 59c10-9 24-11 34-7-8 1-13 6-14 13-1 8 6 13 14 13-10 9-25 10-35 2-8-6-8-14 1-21Z" fill="#f3d9e2" opacity=".22"/>
+
+  <g fill="#f1dce5">
+    <circle cx="811" cy="34" r="1.3"/><circle cx="878" cy="108" r="1"/><circle cx="1096" cy="34" r="1.4"/>
+    <circle cx="1144" cy="119" r="1"/><circle cx="730" cy="89" r="1.2"/><circle cx="942" cy="21" r="1"/>
+    <circle cx="1067" cy="154" r="1.1"/><circle cx="778" cy="142" r=".8"/>
+  </g>
+
+  <g fill="#3a2738">
+    <path d="M558 165h54v155h-54zM618 190h43v130h-43zM669 153h48v167h-48zM720 202h52v118h-52z"/>
+    <path d="M784 176h44v144h-44zM835 206h51v114h-51zM895 170h40v150h-40zM941 191h47v129h-47z"/>
+    <path d="M1045 180h44v140h-44zM1098 205h58v115h-58zM1160 173h40v147h-40z"/>
+  </g>
+  <g fill="url(#windows)" opacity=".72">
+    <path d="M558 165h54v155h-54zM618 190h43v130h-43zM669 153h48v167h-48zM720 202h52v118h-52z"/>
+    <path d="M784 176h44v144h-44zM835 206h51v114h-51zM895 170h40v150h-40zM941 191h47v129h-47z"/>
+    <path d="M1045 180h44v140h-44zM1098 205h58v115h-58zM1160 173h40v147h-40z"/>
+  </g>
+
+  <g>
+    <path d="M684 320V115l13-16 13 16v205Z" fill="url(#tower)"/>
+    <path d="M689 121h17v199h-17z" fill="url(#windows)" opacity=".75"/>
+    <path d="M692 115h10V84h-10zM695 84h4V40h-4zM696 40h2V24h-2z" fill="#d9a9c0"/>
+    <path d="M682 133h29M682 182h29M682 231h29M682 280h29" stroke="#382536" stroke-width="2" opacity=".75"/>
+  </g>
+
+  <path d="M0 266c116-20 177-12 276 2 105 15 199 4 303-1 125-6 226 13 332-1 104-14 197-9 289 3v51H0Z" fill="#21131f"/>
+
+  <g fill="none" stroke="#513348" stroke-width="8" stroke-linecap="round">
+    <path d="M-25 317C34 244 73 188 122 95c16-30 34-52 69-69"/>
+    <path d="M31 250c43-5 72-2 111 14M70 181c-7-30-4-55 6-83M124 108c-4-25 3-44 20-60"/>
+  </g>
+  <g fill="#bd789b">
+    <circle cx="105" cy="67" r="18"/><circle cx="132" cy="47" r="15"/><circle cx="158" cy="62" r="19"/>
+    <circle cx="79" cy="103" r="18"/><circle cx="113" cy="104" r="21"/><circle cx="148" cy="93" r="18"/>
+    <circle cx="43" cy="139" r="21"/><circle cx="76" cy="145" r="18"/><circle cx="110" cy="147" r="20"/>
+    <circle cx="146" cy="139" r="17"/><circle cx="173" cy="117" r="16"/><circle cx="25" cy="184" r="17"/>
+    <circle cx="57" cy="194" r="20"/><circle cx="91" cy="193" r="18"/><circle cx="124" cy="185" r="19"/>
+  </g>
+  <g fill="#e1a8bd" opacity=".9">
+    <circle cx="98" cy="55" r="7"/><circle cx="142" cy="39" r="6"/><circle cx="163" cy="70" r="7"/>
+    <circle cx="71" cy="96" r="7"/><circle cx="122" cy="97" r="8"/><circle cx="153" cy="131" r="7"/>
+    <circle cx="38" cy="130" r="8"/><circle cx="82" cy="157" r="7"/><circle cx="116" cy="173" r="8"/>
+    <circle cx="180" cy="111" r="6"/>
+  </g>
+
+  <g fill="#09090e" transform="translate(0,-14)">
+    <path d="M924 309c-4-19-1-39 11-55 12-16 30-25 48-27 8-1 13-7 16-17l5-12 9 12 12-7 8 14c2 6-1 12-7 17-5 4-12 6-19 8-5 5-9 10-12 16 16 7 32 19 44 34 12 14 27 17 42 13 12-4 23-1 25 7 2 8-6 14-18 14H941c-9 0-15-6-17-17Z"/>
+    <path d="M1072 293c8-15 20-21 31-16 10 4 12 15 5 21-7 6-15 6-24 2l-12 1Z"/>
+  </g>
+  <path d="M1023 226c4 0 6 2 7 5-4-2-7-2-10 0 0-3 1-5 3-5Z" fill="#d992b0" transform="translate(0,-14)"/>
+  <g fill="none" stroke="#382536" stroke-width="2" opacity=".8" transform="translate(0,-14)">
+    <path d="M977 254c-4 17-5 36-4 58m23-58c-6 18-9 37-8 58m18-47c7 12 14 21 24 28m-21-17c8 5 17 9 26 11"/>
+  </g>
+
+  <g fill="#d08baa">
+    <path d="M293 298c21-21 36-19 56-3-15 20-34 25-56 3ZM385 310c17-17 31-17 46-3-12 17-28 20-46 3ZM1092 300c19-20 34-19 51-3-13 19-30 23-51 3Z"/>
+  </g>
+  <g fill="#efc4d2">
+    <circle cx="326" cy="294" r="4"/><circle cx="318" cy="288" r="4"/><circle cx="334" cy="287" r="4"/>
+    <circle cx="405" cy="308" r="4"/><circle cx="398" cy="302" r="4"/><circle cx="412" cy="301" r="4"/>
+    <circle cx="1115" cy="296" r="4"/><circle cx="1108" cy="290" r="4"/><circle cx="1123" cy="290" r="4"/>
+  </g>
+
+  <rect width="1200" height="320" fill="url(#grain)" opacity=".34"/>
+  <path d="M0 0h1200v320H0z" fill="none" stroke="#e0b0c5" stroke-opacity=".34"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="238" y="137" fill="#f7e9ef" font-size="54" font-weight="700" letter-spacing="9">KEYA</text>
+    <path d="M241 153h79" stroke="#d08baa" stroke-width="2"/>
+    <text x="240" y="180" fill="#d9c0cc" font-size="13" letter-spacing="2.4">Redrawing the lines</text>
+  </g>
+</svg>
